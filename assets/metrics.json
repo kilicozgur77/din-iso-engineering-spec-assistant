@@ -1,0 +1,30 @@
+{
+  "total_standard_clauses": 8,
+  "sample_rfqs_audited": 4,
+  "audit_results": {
+    "Pneumatic Conveying Line (Well-Specified Turnkey)": {
+      "coverage_pct": 100.0,
+      "covered_clauses": 8,
+      "total_clauses": 8,
+      "critical_gap_count": 0
+    },
+    "Automated Coastal Shading & Drive Assembly (Partial)": {
+      "coverage_pct": 50.0,
+      "covered_clauses": 4,
+      "total_clauses": 8,
+      "critical_gap_count": 1
+    },
+    "PVD Vacuum Coating Plant (Draft RFQ)": {
+      "coverage_pct": 37.5,
+      "covered_clauses": 3,
+      "total_clauses": 8,
+      "critical_gap_count": 2
+    },
+    "Pneumatic Bulk Conveying System (Incomplete Draft)": {
+      "coverage_pct": 37.5,
+      "covered_clauses": 3,
+      "total_clauses": 8,
+      "critical_gap_count": 3
+    }
+  }
+}
